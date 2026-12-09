@@ -1,0 +1,2630 @@
+{
+  "en": {
+    "help": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "sub-page"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "A LITTLE HELP GOES A LONG WAY"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "Here for the little things."
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "hero-note"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "attrs": {},
+                  "children": [
+                    "Your good thing, looked after."
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Find an answer or get a little help with your order."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "faq"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-help"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Common questions",
+                    {
+                      "tag": "small",
+                      "attrs": {},
+                      "children": [
+                        "Customizing, delivery and orders"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "lookup"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-box"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Find a guest order",
+                    {
+                      "tag": "small",
+                      "attrs": {},
+                      "children": [
+                        "Order number and access details"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "A little more information"
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "shopping"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Shopping policy"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "returns"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Returns & results"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "privacy"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Privacy"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "terms"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Terms of use"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "about"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "About Printine"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "story"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Made for your ideas"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "sub-page"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "GOOD QUESTIONS"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "A little clarity."
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item",
+                "open": null
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "How does personalization work?"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Choose a product, select an available specification, and edit only the allowed fields. Preview the latest changes before adding the item to your bag."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "Can I keep editing a saved design?"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Yes, while your owner session and the source product remain valid. An accepted order keeps its original frozen design."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "Where are shipping prices shown?"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Enter a supported destination at checkout. Available shipping options and quotes appear before you confirm."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "How can a guest view an order?"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Use the order number and access credential from the confirmation. An order number or email alone is not enough."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "Can I reset a forgotten password?"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Email recovery is not implemented yet. If signed in, use account settings to change your password."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "MADE PERSONAL. BY PRINTINE."
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "A little more you."
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "visual-tile",
+                "style": "height:230px;background:#eee5d7"
+              },
+              "children": [
+                {
+                  "tag": "artwork",
+                  "attrs": {
+                    "asset": "tote"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Everyday things. Extraordinary ideas."
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Printine brings product choice, design and preview together. A few words, a favorite image, or one small detail can make an everyday object feel personal."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Explore the complete journey"
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "dark-button",
+                "data-action": "flow-nav",
+                "data-destination": "shop"
+              },
+              "children": [
+                "Find your canvas",
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "story"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "The story behind a little idea"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "story": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "THE PRINTINE JOURNAL"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "Small ideas. Good things."
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "visual-tile",
+                "style": "height:220px;background:#e2e8d9"
+              },
+              "children": [
+                {
+                  "tag": "artwork",
+                  "attrs": {
+                    "asset": "tote"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Some things deserve to be part of the everyday: a favorite phrase, a small reminder, a thought that makes you smile."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Start small. Make it yours."
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Choose an object you already love to use. Keep the design simple. Leave a little room around the words. Then preview the result from more than one angle."
+              ]
+            },
+            {
+              "tag": "blockquote",
+              "attrs": {
+                "style": "margin:22px 0;border-left:2px solid #cbb797;padding-left:15px;font:italic 23px/1.4 var(--serif)"
+              },
+              "children": [
+                "“One of a kind. Just like you.”"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Keep the meaning close."
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "A personal detail does not need to be loud. Sometimes it is simply the right words on something you carry every day."
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "dark-button",
+                "data-action": "flow-nav",
+                "data-destination": "shop"
+              },
+              "children": [
+                "Explore the collection",
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "shopping": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "Shopping policy."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Prices & delivery"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "The server checks product availability, current prices and shipping quotes before an order can be saved. A changed bag or address requires another quote."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Your design"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Review every word, image and selected specification before confirming. A saved order keeps a fixed design and preview rather than following later edits."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "returns": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "A thoughtful result."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Review before confirming"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Personalized items carry your own words and images. Review the visible preview and specification carefully before saving an order."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Something not quite right?"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Keep your order reference and tell support what happened. Include a description of the concern without sharing passwords or access credentials publicly."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "Your ideas stay yours."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Account details"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "The service uses account details to provide sign-in, saved addresses and order access."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Designs & images"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Design drafts and uploads belong to an account or guest session. Knowing a file identifier does not authorize another person to read it."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Order access"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Guest orders require an order number and an access credential. Email matching alone must not expose order information."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "A little understanding."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Your creative material"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Only use artwork you have permission to use. Do not share another customer’s private design or access details."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Availability & changes"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Published products and templates may become unavailable. Current backend permissions and fixed versions govern whether a design can be saved or purchased."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "productShipping": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "sub-page"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "GOOD THINGS TAKE A JOURNEY"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "A little on delivery."
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "soft-panel"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    "Quoted for your destination"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "Choose your country and address at checkout to see available delivery methods, costs and estimated windows."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "Before you save your order"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Check your words, images, chosen specification and address. Your confirmed design is attached to the order."
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "If something needs attention"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Keep your order number and contact support with the issue. "
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "shopping"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Shopping policy"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "returns"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "Returns & results"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "help": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "sub-page"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "A LITTLE HELP GOES A LONG WAY"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "每个小问题，都值得回答。"
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "hero-note"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "attrs": {},
+                  "children": [
+                    "用心照顾，你的每一份期待。"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "找到答案，或为你的订单寻求帮助。"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "faq"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-help"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "常见问题",
+                    {
+                      "tag": "small",
+                      "attrs": {},
+                      "children": [
+                        "定制、配送与订单"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "lookup"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-box"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "查询游客订单",
+                    {
+                      "tag": "small",
+                      "attrs": {},
+                      "children": [
+                        "使用订单号与访问凭据"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "更多信息"
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "shopping"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "购物政策"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "returns"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "退换与成品说明"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "privacy"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "隐私说明"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "terms"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "使用条款"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "about"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "关于 Printine"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "story"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "为每一个灵感而生"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "sub-page"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "GOOD QUESTIONS"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "把问题，说清楚。"
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item",
+                "open": null
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "如何进行定制？"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "选择商品与可用规格，在允许的字段中定制。确认最新预览后，再加入购物车。"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "已保存设计可以继续编辑吗？"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "在所有者会话和来源商品有效时可以继续编辑。已接受的订单保留原来的固定设计。"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "在哪里查看运费？"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "在结算时填写支持的收货地址，确认前可查看配送方式与报价。"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "游客如何查看订单？"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "使用确认信息中的订单号与访问凭据，仅有订单号或邮箱不足以查询。"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "details",
+              "attrs": {
+                "class": "faq-item"
+              },
+              "children": [
+                {
+                  "tag": "summary",
+                  "attrs": {},
+                  "children": [
+                    "忘记密码可以邮件重置吗？"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "目前尚未实现邮件找回。已登录时可在账户设置修改密码。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "MADE PERSONAL. BY PRINTINE."
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "让日常，多一点你的风格。"
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "visual-tile",
+                "style": "height:230px;background:#eee5d7"
+              },
+              "children": [
+                {
+                  "tag": "artwork",
+                  "attrs": {
+                    "asset": "tote"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "日常好物，也有非凡灵感。"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "Printine 把商品选择、设计与预览连接起来。几句文字、一张喜欢的图片，或一个小细节，就能让日常物品拥有专属感。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "体验完整的定制过程"
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "dark-button",
+                "data-action": "flow-nav",
+                "data-destination": "shop"
+              },
+              "children": [
+                "寻找你的创作画布",
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "story"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "关于一点灵感的故事"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "story": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "THE PRINTINE JOURNAL"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "小小灵感，也能成为好物。"
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "visual-tile",
+                "style": "height:220px;background:#e2e8d9"
+              },
+              "children": [
+                {
+                  "tag": "artwork",
+                  "attrs": {
+                    "asset": "tote"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "有些东西，值得成为日常的一部分：一句喜欢的话，一个小小的提醒，一个让你微笑的念头。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "从一点心意开始。"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "选择一件本就喜欢使用的物品。让设计保持简洁，在文字周围留一点呼吸的空间，再从不同角度看看结果。"
+              ]
+            },
+            {
+              "tag": "blockquote",
+              "attrs": {
+                "style": "margin:22px 0;border-left:2px solid #cbb797;padding-left:15px;font:italic 23px/1.4 var(--serif)"
+              },
+              "children": [
+                "“独一无二，正如你。”"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "把意义，留在身边。"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "专属感不必大声宣告。有时，它只是恰好的文字，印在你每天都会带上的物品上。"
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "dark-button",
+                "data-action": "flow-nav",
+                "data-destination": "shop"
+              },
+              "children": [
+                "探索好物合集",
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "shopping": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "购物政策。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "价格与配送"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "保存订单前，服务端会校验商品可用性、当前价格和配送报价。购物车或地址变化后需要重新报价。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "你的设计"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "确认前请检查文字、图片与商品规格。已保存的订单保留固定设计与预览，不随之后的编辑改变。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "returns": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "关于成品与退换。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "确认前检查"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "定制商品包含你的文字和图片。保存订单前，请仔细确认预览与规格。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "如果结果不符合预期"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "保留订单编号，并向支持说明具体问题。请勿公开分享密码或订单访问凭据。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "关于你的资料与设计。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "账户资料"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "使用账户资料提供登录、地址与订单访问。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "设计与图片"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "草稿与上传图片属于对应账户或游客会话。仅知道文件 ID，并不获得他人的读取权限。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "订单访问"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "游客订单需订单号与访问凭据，邮箱匹配本身不能暴露订单信息。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "sub-page policy-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "PRINTINE · INFORMATION"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "使用这份体验之前。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "你的创作素材"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "请仅使用你有权使用的素材，不分享其他客户的私有设计或访问凭据。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "可用性与变更"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "已发布商品或模板可能变为不可用。能否保存或购买取决于后端当前授权及固定版本。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "productShipping": {
+      "tag": "root",
+      "attrs": {},
+      "children": [
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "sub-page"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "sub-eyebrow"
+              },
+              "children": [
+                "GOOD THINGS TAKE A JOURNEY"
+              ]
+            },
+            {
+              "tag": "h1",
+              "attrs": {},
+              "children": [
+                "关于配送的一点说明。"
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "soft-panel"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    "按收货目的地报价"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "结算时填写国家与地址，查看可用配送方式、费用及预计时效。"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "保存订单之前"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "请确认文字、图片、商品规格和收货地址。订单会保留你确认的设计。"
+              ]
+            },
+            {
+              "tag": "h2",
+              "attrs": {},
+              "children": [
+                "如果遇到问题"
+              ]
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "children": [
+                "请保留订单号并向支持人员说明问题。"
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "shopping"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "购物政策"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "attrs": {
+                "class": "info-row-button",
+                "data-action": "flow-nav",
+                "data-destination": "returns"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-arrow"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "row-main"
+                  },
+                  "children": [
+                    "退换与成品说明"
+                  ]
+                },
+                {
+                  "tag": "svg",
+                  "attrs": {
+                    "class": "icon",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "attrs": {
+                        "href": "#i-chevron"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

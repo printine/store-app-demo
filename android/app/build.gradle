@@ -1,0 +1,78 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def keystorePropertiesFile = rootProject.file(
+    project.findProperty("printineSigningProperties") ?: "key.properties"
+)
+def keystoreProperties = new Properties()
+if (keystorePropertiesFile.isFile()) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+def requiredSigningProperties = ["storeFile", "storePassword", "keyAlias", "keyPassword"]
+def hasReleaseSigning = requiredSigningProperties.every {
+    keystoreProperties.getProperty(it)?.trim()
+}
+
+android {
+    namespace = "com.printine.index"
+    // Google Play requires API 36; the pinned Flutter SDK still defaults to 34.
+    compileSdk = 36
+    ndkVersion = "27.0.12077973"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "com.printine.index"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdk = 24
+        targetSdk = 36
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    signingConfigs {
+        release {
+            if (hasReleaseSigning) {
+                // Paths in key.properties are relative to android/.
+                storeFile = rootProject.file(keystoreProperties.getProperty("storeFile"))
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
+                storeType = "JKS"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.release
+        }
+    }
+}
+
+tasks.matching { it.name == "preReleaseBuild" }.configureEach {
+    doFirst {
+        if (!hasReleaseSigning) {
+            throw new GradleException("Release signing requires a valid signing properties file. Copy android/key.properties.example to android/key.properties and provide your release key details, or set -PprintineSigningProperties.")
+        }
+        if (!rootProject.file(keystoreProperties.getProperty("storeFile")).isFile()) {
+            throw new GradleException("Release signing keystore does not exist. Check storeFile in your signing properties file.")
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}

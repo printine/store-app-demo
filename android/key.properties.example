@@ -1,0 +1,6 @@
+# Copy to key.properties; keep passwords and private keys out of Git.
+# storeFile is relative to android/ (absolute paths also work).
+storeFile=signing/app-signing-key.jks
+storePassword=REPLACE_WITH_LOCAL_PASSWORD
+keyAlias=printine-app-signing
+keyPassword=REPLACE_WITH_LOCAL_PASSWORD

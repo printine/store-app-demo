@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160" fill="none">
+  <title>No orders</title>
+  <ellipse cx="100" cy="145" rx="61" ry="5" fill="#EEE8DD"/>
+  <circle cx="100" cy="78" r="64" fill="#F6F2E9"/>
+  <path d="M62 22h65a5 5 0 0 1 5 5v105l-7-5-7 5-7-5-7 5-7-5-7 5-7-5-7 5-7-5-7 5V22Z" fill="#FFFDF8" stroke="#BAAC93" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="77" y="41" width="30" height="5" rx="2.5" fill="#C8B99D"/>
+  <path d="M77 59h40M77 69h30M77 79h35" stroke="#DDD3C2" stroke-width="3" stroke-linecap="round"/>
+  <path d="m107 106 25-14 25 14v28l-25 14-25-14v-28Z" fill="#DFE6D7" stroke="#98A68B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="m107 106 25 14 25-14M132 120v28m-13-49 25 14v10" stroke="#98A68B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M155 42h10m-5-5v10M39 97h6m-3-3v6" stroke="#CF967E" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="44" cy="54" r="2.5" fill="#D9CDB6"/>
+</svg>
